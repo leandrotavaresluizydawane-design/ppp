@@ -1,0 +1,135 @@
+body {
+    background: radial-gradient(circle at center, #2e004f, #1a002b, #0b0015); /* Fundo cósmico roxo escuro */
+    color: #f8c6ff; /* Rosa claro para texto */
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 20px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #ff80d5; /* Rosa vibrante */
+    font-size: 1.4em;
+    text-decoration: none;
+    text-shadow:
+        0 0 5px #ff80d5,
+        0 0 15px #c43cff;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #d48aff; /* Roxo claro */
+    text-shadow:
+        0 0 10px #d48aff,
+        0 0 20px #ff66ff;
+}
+
+h1 {
+    color: #d48aff;
+    text-align: center;
+    font-size: 4em;
+    text-shadow:
+        0 0 10px #d48aff,
+        0 0 20px #ff66ff,
+        0 0 30px #bb33ff;
+    margin-bottom: 40px;
+}
+
+p {
+    font-size: 1.3em;
+    line-height: 1.6;
+    text-align: center;
+    max-width: 800px;
+    margin: 20px auto;
+    color: #f2b5ff;
+    text-shadow:
+        0 0 5px #f2b5ff,
+        0 0 10px #d48aff;
+}
+
+.neon-text {
+    background: linear-gradient(135deg, #3b0066, #7f007f);
+    border-radius: 12px;
+    padding: 25px;
+    border: 2px solid #d48aff;
+    color: #ffb6ff;
+    text-shadow:
+        0 0 6px #ffb6ff,
+        0 0 12px #d48aff;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+button {
+    background: linear-gradient(45deg, #7f007f, #d48aff);
+    border: none;
+    border-radius: 10px;
+    color: #fff0ff;
+    padding: 15px 35px;
+    font-size: 1.5em;
+    cursor: pointer;
+    box-shadow:
+        0 0 10px #d48aff,
+        0 0 20px #ff66ff;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(45deg, #ff66ff, #bb33ff);
+    box-shadow:
+        0 0 15px #ff66ff,
+        0 0 30px #bb33ff;
+}
+
+.neon-text a {
+    color: #ff80d5;
+    text-decoration: none;
+    text-shadow:
+        0 0 5px #ff80d5,
+        0 0 15px #c43cff;
+    transition: color 0.3s ease;
+}
+
+.neon-text a:hover {
+    color: #d48aff;
+    text-shadow:
+        0 0 10px #d48aff,
+        0 0 20px #ff66ff;
+}
+h4{
+text-align: center;
+
+
+
+}
+img {
+    display: block;
+    max-width: 90%;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 15px;
+    border: 3px solid #bb33ff;
+    box-shadow:
+        0 0 15px #d48aff,
+        0 0 30px #ff66ff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.03);
+    box-shadow:
+        0 0 25px #ff80d5,
+        0 0 50px #bb33ff;
+}
